@@ -107,6 +107,33 @@
         "footer": []
       },
       "index": 3
+    },
+    {
+      "id": "eu4iact42x",
+      "name": {
+        "tr": "AB Yapay Zekâ Yasası ve ISO/IEC 42001: proje lideri için eşleme",
+        "en": "EU AI Act and ISO/IEC 42001: a mapping for the project lead",
+        "de": "KI-Verordnung (EU AI Act) und ISO/IEC 42001: Zuordnung für Projektleiter",
+        "es": "Ley de IA de la UE e ISO/IEC 42001: correspondencia para el líder de proyecto",
+        "ar": "قانون الذكاء الاصطناعي الأوروبي وISO/IEC 42001: مطابقة لقائد المشروع"
+      },
+      "description": {
+        "tr": "AB Yapay Zekâ Yasası yükümlülükleri ISO/IEC 42001 maddelerine nasıl eşlenir? Risk sınıfları, takvim, eşleme tablosu ve proje lideri için beş adım.",
+        "en": "How EU AI Act obligations map to ISO/IEC 42001 clauses and Annex A controls: risk classes, timeline, a mapping table and five steps for the project lead.",
+        "de": "Wie sich Pflichten der KI-Verordnung auf ISO/IEC 42001 abbilden lassen: Risikoklassen, Zeitplan, Zuordnungstabelle und fünf Schritte für die Projektleitung.",
+        "es": "Cómo se corresponden las obligaciones de la Ley de IA de la UE con ISO/IEC 42001: clases de riesgo, calendario, tabla de correspondencia y cinco pasos.",
+        "ar": "كيف تُطابَق التزامات قانون الذكاء الاصطناعي الأوروبي مع بنود ISO/IEC 42001: فئات المخاطر والجدول الزمني وجدول المطابقة وخمس خطوات لقائد المشروع."
+      },
+      "path": "ab-yapay-zeka-yasasi-ve-iso-42001",
+      "icon": "gavel",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [],
+        "footer": []
+      },
+      "index": 4
     }
   ],
   "desc": [],

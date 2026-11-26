@@ -9,6 +9,7 @@ Web: https://sevgane.com/tr/ · Telefon: +90 531 679 10 14 · E-posta: yunus@sev
 - [Uzaktan AI Projeleri: Kanada, Almanya, Dubai](https://sevgane.com/tr/uzaktan-ai-projeleri/): Kanada (görüntü işleme), Almanya (kargo ve depo yapay zekâsı) ve Dubai'de (AI destekli topraksız tarım) son beş yılda uzaktan çalıştığım projeler.
 - [ISO/IEC 42001 Yapay Zekâ Yönetişimi](https://sevgane.com/tr/iso-42001-yapay-zeka-yonetisimi/): ISO/IEC 42001 yapay zekâ yönetim sistemi nedir, proje liderliğinde nasıl uygulanır?
 - [Uzaktan Head of AI ve AI Program Director](https://sevgane.com/tr/head-of-ai-remote/): Yunus Sevğane, yapay zekâ projelerinde proje lideri olarak uzaktan Head of AI ve AI Program Director rollerine açık.
+- [Yarı Zamanlı (Fractional) Head of AI ve Chief AI Officer](https://sevgane.com/tr/fractional-head-of-ai/): Tam zamanlı yönetici almadan yapay zekâ liderliği: fractional Head of AI / CAIO ne yapar, hangi işaretler gerektirir, CTO farkı ve ilk 90 gün.
 - [Proje Yönetimi](https://sevgane.com/tr/proje-yonetimi/): Yapay zekâ projelerinde proje lideri / ekip kaptanı: keşiften bakıma yöntem, kapsam-bütçe-risk kontrolü, ISO 42001.
 - [Hizmetlerim](https://sevgane.com/tr/services/): Yapay zekâ projeleri, proje yönetimi, web, mobil, backend, DevOps, ISO uyumu, IT danışmanlık ve pazaryeri entegrasyonu: her alanda yönetim yöntemim.
 - [Projeler ve Vaka Çalışmaları](https://sevgane.com/tr/projeler/): 200+ kurumsal web sitesi, 10+ mobil uygulama, 3+ pazaryeri entegrasyonu, altyapı ve yapay zekâ projeleri: proje türlerine göre yürüttüğüm işler ve rolüm.
@@ -35,6 +36,7 @@ Web: https://sevgane.com/tr/ · Telefon: +90 531 679 10 14 · E-posta: yunus@sev
 - [Yapay zekâ projelerinde proje yöneticisinin rolü](https://sevgane.com/tr/yapay-zeka-projelerinde-proje-yoneticisinin-rolu/): AI agent, LLM RAG ve ince ayar projelerinde proje yöneticisi ne yapar?
 - [ISO/IEC 42001 ile yapay zekâ yönetişimi: proje liderinin kontrol listesi](https://sevgane.com/tr/iso-iec-42001-yapay-zeka-yonetisimi-kontrol-listesi/): ISO/IEC 42001 bakışıyla bir yapay zekâ projesinde proje liderinin sorması gereken sorular: amaç, sorumlu, veri, risk, etki, üçüncü taraflar ve izleme.
 - [Uzaktan ve farklı saat dilimlerinde yapay zekâ ekibi yönetmek](https://sevgane.com/tr/uzaktan-ve-farkli-saat-dilimlerinde-ai-ekibi-yonetmek/): Uzaktan çalışan, farklı saat dilimlerine yayılmış bir yapay zekâ ekibini yönetmek: yazılı iletişim, karar kayıtları, iletişim ritmi, gösterim ve devir.
+- [AB Yapay Zekâ Yasası ve ISO/IEC 42001: proje lideri için eşleme](https://sevgane.com/tr/ab-yapay-zeka-yasasi-ve-iso-42001/): AB Yapay Zekâ Yasası yükümlülükleri ISO/IEC 42001 maddelerine nasıl eşlenir?
 
 ## Diger
 - [sitemap.xml](https://sevgane.com/sitemap.xml): tum URL listesi

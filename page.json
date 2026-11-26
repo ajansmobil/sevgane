@@ -88,6 +88,35 @@
       "index": 2
     },
     {
+      "id": "fh4i7c0aq2",
+      "name": {
+        "tr": "Yarı Zamanlı (Fractional) Head of AI ve Chief AI Officer",
+        "en": "Fractional Head of AI and Chief AI Officer",
+        "de": "Fractional Head of AI und Chief AI Officer (Teilzeit)",
+        "es": "Head of AI y Chief AI Officer fraccional",
+        "ar": "رئيس الذكاء الاصطناعي بدوام جزئي (Fractional Head of AI)"
+      },
+      "description": {
+        "tr": "Tam zamanlı yönetici almadan yapay zekâ liderliği: fractional Head of AI / CAIO ne yapar, hangi işaretler gerektirir, CTO farkı ve ilk 90 gün.",
+        "en": "AI leadership without a full-time hire: what a fractional Head of AI / CAIO does, the signals you need one, how it differs from a CTO, first 90 days.",
+        "de": "KI-Führung ohne Vollzeitstelle: was ein Fractional Head of AI / CAIO tut, woran man den Bedarf erkennt, Abgrenzung zum CTO und die ersten 90 Tage.",
+        "es": "Liderazgo de IA sin contratar a tiempo completo: qué hace un Head of AI / CAIO fraccional, cuándo lo necesita, diferencia con el CTO y primeros 90 días.",
+        "ar": "قيادة الذكاء الاصطناعي دون تعيين بدوام كامل: ماذا يفعل رئيس الذكاء الاصطناعي بدوام جزئي، ومتى تحتاجه، والفرق عن CTO، وأول 90 يومًا."
+      },
+      "path": "fractional-head-of-ai",
+      "icon": "timelapse",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "wis0b2"
+        ],
+        "footer": []
+      },
+      "index": 3
+    },
+    {
       "id": "cjkjno5l57",
       "name": {
         "tr": "Proje Yönetimi",
@@ -114,7 +143,7 @@
         ],
         "footer": []
       },
-      "index": 3
+      "index": 4
     },
     {
       "name": {
@@ -129,7 +158,7 @@
       "id": "hs54qzyeyo",
       "url": "",
       "path": "services",
-      "index": 4,
+      "index": 5,
       "icon": "home",
       "desing": {
         "header": [],
@@ -174,7 +203,7 @@
         ],
         "footer": []
       },
-      "index": 5
+      "index": 6
     },
     {
       "id": "ssih4bmxzd",
@@ -204,7 +233,7 @@
         ],
         "footer": []
       },
-      "index": 6
+      "index": 7
     },
     {
       "id": "gs6oawb05w",
@@ -233,7 +262,7 @@
         ],
         "footer": []
       },
-      "index": 7
+      "index": 8
     },
     {
       "name": {
@@ -245,7 +274,7 @@
       "id": "yvi9dlb59o",
       "url": "",
       "path": "kurumsal",
-      "index": 8,
+      "index": 9,
       "desing": {
         "header": [],
         "body": [
@@ -288,7 +317,7 @@
         ],
         "footer": []
       },
-      "index": 9
+      "index": 10
     },
     {
       "name": {
@@ -303,7 +332,7 @@
       "id": "xnzu5au0ag",
       "url": "",
       "path": "iletisim",
-      "index": 10,
+      "index": 11,
       "icon": "home",
       "desing": {
         "header": [],

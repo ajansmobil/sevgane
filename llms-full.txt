@@ -111,6 +111,8 @@ Risk ve etki: riskler sahibi ve önlemiyle kayıt altına alınır; insan onayı
 Bu soruların ayrıntılı listesi için proje liderinin ISO/IEC 42001 kontrol listesi yazısına bakın.
 Ne yapmıyorum?
 Kuruluşunuz adına ISO/IEC 42001 belgesi vermem, akredite denetim yapmam ve hukuki uyum görüşü bildirmem. Standart gönüllüdür ve yasal yükümlülüklerin yerine geçmez. Benim katkım, yönetişimi projenin sonuna eklenen bir belge yığını yerine, kararları besleyen bir kayıt olarak baştan kurmaktır.
+AB Yapay Zekâ Yasası ile ilişkisi
+ISO/IEC 42001 gönüllü bir standarttır; AB Yapay Zekâ Yasası (Tüzük (AB) 2024/1689) ise bağlayıcıdır. Yasanın yüksek riskli sistemlerden istediği risk yönetimi, veri yönetişimi, kayıt, insan gözetimi ve izleme yükümlülüklerinin 42001 maddelerine nasıl eşlendiğini AB Yapay Zekâ Yasası ve ISO/IEC 42001 eşlemesi yazısında tablo olarak anlattım.
 Sık sorulan sorular
 ISO/IEC 42001 ile ISO/IEC 27001 arasındaki fark nedir?
 ISO/IEC 27001 bilgi güvenliği yönetim sistemini, ISO/IEC 42001 ise yapay zekâ yönetim sistemini tarif eder. İkisi de ortak bir yönetim sistemi iskeleti kullanır; 42001 ek olarak yapay zekâya özgü risk, etki, şeffaflık ve yaşam döngüsü konularını ele alır.
@@ -149,6 +151,8 @@ Uzaktan ve farklı saat dilimlerinde nasıl çalışırım?
 Kanada, Dubai (BAE) ve Almanya'daki projelerde uzaktan çalıştım ( ayrıntı ). Uzaktan çalışmanın dayanağı yazılı ve kayıtlı iletişimdir: karar kayıtları, ortak görev panosu, kısa ve düzenli durum bildirimi ve saat dilimleri arasında ortak bir görüşme penceresi. Bu sayede ekipler birbirini beklemeden ilerler. Ayrıca uzaktan yapay zekâ ekibi yönetimi yazısına bakabilirsiniz.
 Hangi çerçeveyle yönetirim?
 Önce pilot, sonra ölçek: hedef ve başarı ölçütü yazılır, küçük bir pilotla başlanır, sonuç ölçülür. Kapsam değişiklikleri yazılı alınır ve süreye-bütçeye etkisiyle karara bağlanır. Riskler sahibi ve önlemiyle kayda geçer. Yönetim ile teknik ekip aynı karar kaydına bakar. Ayrıntı için Proje Yönetimi sayfasına bakın.
+Head of AI, CTO ve AI Program Director: kısa karşılaştırma
+Head of AI hangi yapay zekâ işinin yapılacağını ve riskleri sahiplenir; CTO tüm teknoloji yığınını, mimariyi ve mühendislik ekibini; AI Program Director ise birbirine bağlı yapay zekâ projelerinin bütçe, bağımlılık ve teslimlerini. Chief AI Officer (CAIO) aynı sorumluluğun üst yönetimdeki adıdır. Rol tablosu ve tam zamanlı ekip kurulmadan önce yarı zamanlı model için Fractional Head of AI sayfasına bakın.
 Sık sorulan sorular
 Head of AI ile AI Program Director arasındaki fark nedir?
 Head of AI, kuruluşun yapay zekâ stratejisini ve ekibini sahiplenir. AI Program Director, birbirine bağlı yapay zekâ projelerini bütçe, bağımlılık, teslim ve yönetişim açısından tek program olarak yürütür. Küçük kuruluşlarda iki rol aynı kişide birleşebilir.
@@ -161,11 +165,61 @@ Tam zamanlı, dönemsel ya da danışmanlık biçimindeki modeller görüşmede 
 Görüşme için
 İlk adım kısa bir ön görüşmedir. İletişim sayfasından ya da WhatsApp (+90 531 679 10 14) üzerinden yazabilir, e-posta için yunus@sevgane.com adresini kullanabilirsiniz.
 İlgili sayfalar
+Yarı zamanlı (fractional) Head of AI
 Proje Yönetimi
 ISO/IEC 42001 yapay zekâ yönetişimi
 Uzaktan AI projeleri: Kanada, Almanya, Dubai
 Özgeçmiş
 Sıkça sorulan sorular
+
+---
+
+## Yarı Zamanlı (Fractional) Head of AI ve Chief AI Officer
+https://sevgane.com/tr/fractional-head-of-ai/
+
+Tam zamanlı yönetici almadan yapay zekâ liderliği: fractional Head of AI / CAIO ne yapar, hangi işaretler gerektirir, CTO farkı ve ilk 90 gün.
+
+Yarı Zamanlı (Fractional) Head of AI ve Chief AI Officer
+Fractional Head of AI ne demek?
+Fractional (yarı zamanlı) Head of AI , bir kuruluşun yapay zekâ liderliğini tam zamanlı bir yönetici işe almadan, haftanın belirli günlerinde ya da belirli bir dönem boyunca üstlenen kişidir. Aynı rol bazen fractional Chief AI Officer (CAIO) adıyla geçer. Görev değişmez: hangi yapay zekâ işinin yapılacağına karar verdirmek, ekibi ve tedarikçileri tek bir plana bağlamak, riskleri ve yönetişimi baştan kurmak ve sonucu ölçmek. Fark, kuruluşun ihtiyacı kadar zaman ayrılmasıdır.
+Hangi işaretler bu rolü gerektirir?
+Birden çok pilot var, hiçbiri üretime geçmiyor. Denemeler farklı ekiplere dağılmış; ortak başarı ölçütü ve karar kaydı yok.
+Yönetim «yapay zekâ ile ne yapacağız?» diye soruyor ama bunu sahiplenen kimse yok. Tam zamanlı bir yapay zekâ yöneticisi için iş hacmi ya da bütçe henüz oluşmamış.
+Model ve tedarikçi seçimi yalnız teknik ekibe kalmış. Maliyet, veri erişimi ve sözleşme riskleri yönetim düzeyinde konuşulmuyor.
+Müşteri ya da düzenleyici yönetişim soruyor. ISO/IEC 42001 veya AB Yapay Zekâ Yasası beklentilerine karşı kimin sorumlu olduğu belirsiz.
+Ekip uzakta ve farklı saat dilimlerinde. İşler birbirini bekliyor, kararlar sohbet geçmişinde kayboluyor.
+Head of AI, CAIO, CTO ve AI Program Director farkı
+Rol Neyi sahiplenir? Yanıtladığı soru
+Head of AI Yapay zekâ stratejisi, öncelikler, ekip ve riskler Hangi yapay zekâ işini, hangi sırayla yapalım?
+Chief AI Officer (CAIO) Aynı sorumluluğun üst yönetim (C-level) karşılığı: yapay zekânın iş modeline, yönetişime ve kurumsal riske etkisi Yapay zekâ işimizi ve risk profilimizi nasıl değiştirir?
+CTO Tüm teknoloji yığını, mimari, mühendislik ekibi ve altyapı Sistemlerimizi nasıl kurar ve işletiriz?
+AI Program Director Birbirine bağlı yapay zekâ projelerinin bütçesi, bağımlılıkları, teslimleri ve yönetişimi Bu projeler zamanında, bütçede ve birlikte nasıl teslim edilir?
+Küçük ve orta ölçekli kuruluşlarda bu roller çoğu zaman tek kişide birleşir. Fractional modelde Head of AI ve AI Program Director yükünü üstlenirim; CTO'nun yerine geçmem, onunla aynı karar kaydı üzerinde çalışırım. Tam zamanlı rol için bkz. Uzaktan Head of AI ve AI Program Director .
+Fractional çalışmada ilk 90 gün
+1–30. gün, keşif ve envanter: iş hedefleri, süren yapay zekâ girişimleri, veri ve sistem envanteri, tedarikçi haritası ve ilk risk kaydı çıkarılır. Yapılmayacak işler de yazılır.
+31–60. gün, pilot ve yönetişim: ölçülebilir başarı ölçütü olan bir ya da iki pilot seçilir; her birinin sahibi, veri kaynağı ve izleme biçimi ISO/IEC 42001 bakışıyla kayda geçer.
+61–90. gün, ölçüm ve karar: pilot sonuçları, planlanan ve gerçekleşen süre-bütçe karşılaştırması ile kalıcı ekip ya da tam zamanlı rol ihtiyacı yönetime sunulur; genişletme, durdurma ya da yön değiştirme kararı yazılı alınır.
+Çalışma ritmi yazılıdır: kısa ve düzenli durum bildirimi, ortak görev panosu ve karar kaydı. Haftada ayrılacak gün sayısı ve dönemin uzunluğu ilk görüşmede kapsamla birlikte yazılı bir plana dönüşür. Ayrıntı: Çalışma biçimi .
+Bu rolü hangi deneyimle üstleniyorum?
+Yazılım geliştirici kökenli bir proje yöneticisiyim; 2014'ten beri ekip ve proje yönetimi yürütüyorum ve 200'den fazla kurumsal web projesinde çalıştım. Yapay zekâ tarafında AI agent süreçleri, LLM RAG ve LLM ince ayarı üzerinde çalıştım; Kanada, Dubai (BAE) ve Almanya'daki projelerde uzaktan yer aldım ( ayrıntı ). ISO/IEC 42001:2023 Baş Denetçi eğitimini 2025'te tamamladım; bu bir eğitim belgesidir, kuruluş adına belgelendirme yetkisi değildir. Deneyimim Özgeçmiş ve Projeler sayfalarındadır.
+Sık sorulan sorular
+Fractional Head of AI ile danışman arasındaki fark nedir?
+Danışman öneri verir ve ayrılır. Fractional Head of AI belirli günlerde çalışsa da rolün sorumluluğunu üstlenir: kararların sahibi olur ve sonucu ekiple birlikte taşır.
+Ne zaman tam zamanlı bir Head of AI gerekir?
+Yapay zekâ işleri birden çok ekipte sürekli üretime giriyorsa ve haftalık karar yükü ayrılan süreyi aşıyorsa. İlk 90 günün sonunda bu ihtiyaç ölçülür ve yazılı öneri olarak sunulur.
+Uzaktan çalışıyor musunuz?
+Evet. Kanada, Almanya ve BAE pazarlarında farklı saat dilimleriyle uzaktan çalışırım; dayanak yazılı iletişim, karar kaydı ve ortak bir görüşme penceresidir.
+Süre ve ücret nasıl belirlenir?
+Haftalık gün sayısı, dönem ve teslimler ilk görüşmede kapsamla birlikte netleşir; ücret bu yazılı kapsam üzerinden teklif edilir.
+Görüşme için
+İlk adım kısa bir ön görüşmedir. İletişim sayfasını kullanabilir, WhatsApp (+90 531 679 10 14) üzerinden ya da yunus@sevgane.com adresine yazabilirsiniz.
+İlgili sayfalar
+Uzaktan Head of AI ve AI Program Director
+ISO/IEC 42001 yapay zekâ yönetişimi
+AB Yapay Zekâ Yasası ve ISO/IEC 42001 eşlemesi
+Proje Yönetimi
+Uzaktan AI projeleri
+SSS
 
 ---
 
@@ -401,6 +455,10 @@ Yapay zekâ projelerinde proje yönetimi, ISO/IEC 42001 yönetişimi ve uzaktan 
 
 Blog
 Yapay zekâ projelerinde proje yönetimi, ISO/IEC 42001 bakışıyla yönetişim ve uzaktan ekip liderliği üzerine notlar. Yazılar yalnızca kendi çalışma yöntemimi ve bilgi birikimimi anlatır; belirli bir müşteri ya da ölçülmüş sonuç iddiası içermez.
+Yönetişim · 26 Kasım 2026 · 3 dk okuma
+AB Yapay Zekâ Yasası ve ISO/IEC 42001: proje lideri için eşleme
+AB Yapay Zekâ Yasası yükümlülükleri ISO/IEC 42001 maddelerine nasıl eşlenir? Risk sınıfları, takvim, eşleme tablosu ve proje lideri için beş adım.
+Yazıyı oku →
 Proje Yönetimi · 8 Kasım 2026 · 3 dk okuma
 Yapay zekâ projelerinde proje yöneticisinin rolü
 AI agent, LLM RAG ve ince ayar projelerinde proje yöneticisi ne yapar? Hedef, veri, yetki sınırı, pilot ve karar kayıtlarıyla bir proje liderinin çalışma çerçevesi.
@@ -1229,6 +1287,55 @@ Uzak ekiplerde sorunlar geç fark edilir, çünkü koridorda karşılaşma yoktu
 Dağınık bir ekipte bir kişinin yokluğu daha pahalıdır. Bu yüzden teknik dokümantasyonu ve kullanım bilgisini işin sonuna bırakmaz, süreç boyunca güncel tutarım; teslimde ekibe kısa bir bilgi aktarımı yaparım. Amaç, sistemin benim olmadan da işletilebilmesidir.
 Özet
 Uzaktan çalışmak, daha çok toplantı değil daha net yazı demektir: yazılı karar, ortak pano, belirli bir ritim, çalışan çıktı ve görünür risk. Uzaktan ve farklı saat dilimlerinde çalışma biçimimi Çalışma Biçimi sayfasında, sık sorulanları SSS sayfasında bulabilirsiniz.
+Yazar: Yunus Sevğane
+Yazılım kökenli proje yöneticisi. Yapay zekâ projelerinde proje lideri / ekip kaptanı olarak uzaktan C-level rollere (Head of AI, AI Program Director) açığım.
+Hakkımda · Teklif iste
+
+---
+
+## AB Yapay Zekâ Yasası ve ISO/IEC 42001: proje lideri için eşleme
+https://sevgane.com/tr/ab-yapay-zeka-yasasi-ve-iso-42001/
+
+AB Yapay Zekâ Yasası yükümlülükleri ISO/IEC 42001 maddelerine nasıl eşlenir?
+
+AB Yapay Zekâ Yasası ve ISO/IEC 42001: proje lideri için eşleme
+Yönetişim · 26 Kasım 2026 · 3 dk okuma · Yunus Sevğane
+AB Yapay Zekâ Yasası — resmî adıyla Tüzük (AB) 2024/1689 — bağlayıcı bir hukuk kuralıdır; ISO/IEC 42001:2023 ise gönüllü bir yapay zekâ yönetim sistemi standardıdır. İkisi aynı şey değildir ama çoğu zaman aynı soruları sorar: amaç ne, sorumlu kim, veri nereden geliyor, risk nasıl ölçülüyor, insan nerede devreye giriyor, sistem nasıl izleniyor? Bu yazı ikisini bir yapay zekâ projesini yöneten proje liderinin gözünden eşler. Hukuki görüş değildir; bağlayıcı yorum için hukuk danışmanına başvurun.
+Yasa kimi kapsar?
+Yasa rolleri ayırır: yapay zekâ sistemini geliştirip kendi adıyla piyasaya süren sağlayıcı , sistemi kendi işinde kullanan uygulayıcı (deployer), ayrıca ithalatçı ve dağıtıcı. Kapsam AB'de kurulu olmakla sınırlı değildir: AB pazarına sistem sunan ya da çıktısı AB'de kullanılan sağlayıcı ve uygulayıcılar da kapsama girer. Kanada, Türkiye veya BAE'den Almanya'ya hizmet veren bir ekip için ilk soru budur: bu projede rolümüz ne?
+Risk sınıfları
+Yasaklı uygulamalar (Md. 5): örneğin sosyal puanlama ve kişinin zararına davranışı çarpıtan manipülatif teknikler.
+Yüksek riskli sistemler (Md. 6, Ek I ve Ek III): örneğin işe alım ve çalışan değerlendirme, kredi değerlendirmesi, eğitimde sınav ve yerleştirme, kritik altyapı.
+Şeffaflık yükümlülükleri (Md. 50): kullanıcıya bir yapay zekâ ile konuştuğunu bildirmek, üretilmiş içeriği işaretlemek.
+Genel amaçlı yapay zekâ modelleri (Bölüm V): model sağlayıcıları için belgeleme ve telif politikası gibi ayrı yükümlülükler.
+Takvim
+1 Ağustos 2024: yasa yürürlüğe girdi.
+2 Şubat 2025: yasaklı uygulamalar ve yapay zekâ okuryazarlığı (Md. 4) uygulanmaya başladı.
+2 Ağustos 2025: genel amaçlı modellere ilişkin kurallar, yönetişim ve yaptırım hükümleri.
+2 Ağustos 2026: genel uygulama tarihi, Ek III yüksek riskli sistemler dahil.
+2 Ağustos 2027: Ek I kapsamındaki ürünlere gömülü yüksek riskli sistemler.
+Komisyon'un Kasım 2025'te önerdiği «Dijital Omnibus» paketi, yüksek riskli yükümlülüklerin başlangıcını uyumlaştırılmış standartların hazır olmasına bağlayarak ertelemeyi öngörüyor. Proje planına tarih yazmadan önce güncel metni EUR-Lex'ten doğrulayın.
+Eşleme tablosu: yüksek riskli sistem yükümlülükleri ve ISO/IEC 42001
+Yasa yükümlülüğü ISO/IEC 42001 karşılığı Proje liderinin kanıtı
+Risk yönetim sistemi (Md. 9) Madde 6.1 ve 8.2–8.3: yapay zekâ risk değerlendirmesi ve işlenmesi Sahibi ve önlemi yazılı güncel risk kaydı
+Veri ve veri yönetişimi (Md. 10) Ek A.7: yapay zekâ sistemleri için veri Veri kaynağı, kalite, temsil ve izin kaydı
+Teknik dokümantasyon ve kayıt tutma (Md. 11–12) Ek A.6: yaşam döngüsü; Madde 7.5: belgelenmiş bilgi Sistem tanımı, sürüm geçmişi, log politikası
+Şeffaflık ve kullanım talimatı (Md. 13) Ek A.8: ilgili taraflara bilgi Kullanıcı talimatı, bilinen sınırlar
+İnsan gözetimi (Md. 14) Ek A.9: sistemlerin kullanımı; Ek A.3: roller ve sorumluluklar Kim onaylar, kim durdurur: yazılı yetki
+Doğruluk, sağlamlık, siber güvenlik (Md. 15) Ek A.6: doğrulama ve geçerleme (ISO/IEC 27001 ile birlikte) Değerlendirme seti, eşikler, güvenlik testleri
+Kalite yönetim sistemi (Md. 17) Madde 4–10: yönetim sisteminin bütünü Politika, iç denetim, yönetimin gözden geçirmesi
+Temel haklar etki değerlendirmesi (Md. 27, belirli uygulayıcılar) Madde 6.1.4 ve 8.4: etki değerlendirmesi; Ek A.5 Etki değerlendirme kaydı
+Değer zinciri sorumlulukları (Md. 25) Ek A.10: üçüncü taraf ve müşteri ilişkileri Tedarikçi ve model sözleşme kaydı
+Piyasa sonrası izleme, ciddi olay bildirimi (Md. 72–73) Madde 9 performans değerlendirme, Madde 10 iyileştirme İzleme panosu ve olay prosedürü
+ISO/IEC 42001 neyi sağlamaz?
+42001 belgesi yasaya uygunluk anlamına gelmez. Standart AB'de uyumlaştırılmış standart olarak yayımlanmadığı için tek başına uygunluk karinesi doğurmaz; uyumlaştırılmış standartlar CEN-CENELEC JTC 21'de hazırlanıyor. Uygunluk değerlendirmesi, CE işareti ve AB veritabanına kayıt (Md. 49) gibi ürün düzeyindeki yükümlülükler ayrıca karşılanır. Yine de 42001 ile kurulan yönetim sistemi, yasanın istediği kanıtların çoğu için hazır bir iskelet verir: aynı risk kaydı, aynı rol tanımları, aynı izleme döngüsü.
+Proje lideri için beş adım
+Envanter: projedeki yapay zekâ sistemlerini ve her birinde rolünüzü (sağlayıcı mı, uygulayıcı mı) yazın.
+Sınıflandırma: her sistemi yasaklı, yüksek riskli, şeffaflık ya da diğer olarak işaretleyin; gerekçeyi kaydedin.
+Boşluk analizi: yukarıdaki tabloyu satır satır doldurun; kanıtı olmayan satır açık iştir.
+Sahiplik: her satıra bir sorumlu ve tarih verin; karar kaydına işleyin.
+Takvim ve kanıt klasörü: güncel uygulama tarihine göre önceliklendirin; kanıtları tek bir yerde, sürümüyle tutun.
+Proje düzeyindeki ayrıntılı sorular için ISO/IEC 42001 kontrol listesi yazısına, yaklaşımım için ISO/IEC 42001 yapay zekâ yönetişimi sayfasına, bu işi sahiplenecek bir rol arıyorsanız Fractional Head of AI sayfasına bakın.
 Yazar: Yunus Sevğane
 Yazılım kökenli proje yöneticisi. Yapay zekâ projelerinde proje lideri / ekip kaptanı olarak uzaktan C-level rollere (Head of AI, AI Program Director) açığım.
 Hakkımda · Teklif iste
