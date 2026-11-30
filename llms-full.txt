@@ -96,7 +96,7 @@ https://sevgane.com/tr/iso-42001-yapay-zeka-yonetisimi/
 
 ISO/IEC 42001 yapay zekâ yönetim sistemi nedir, proje liderliğinde nasıl uygulanır?
 
-ISO/IEC 42001 Yapay Zekâ Yönetişimi
+ISO 42001 Yapay Zekâ Yönetişimi ve Baş Denetçi Eğitimi
 ISO/IEC 42001 nedir?
 ISO/IEC 42001:2023 , kuruluşların yapay zekâyı sorumlu biçimde geliştirmesi, sağlaması ya da kullanması için bir yapay zekâ yönetim sistemi kurmasını tarif eden uluslararası standarttır. Tek bir modeli ya da ürünü değil, kuruluşun yapay zekâyı nasıl yönettiğini ele alır: politika, roller ve sorumluluklar, risk ve etki değerlendirmesi, yaşam döngüsü, veri, üçüncü taraflar, izleme ve sürekli iyileştirme. Yapısı ISO/IEC 27001 gibi diğer yönetim sistemi standartlarıyla uyumludur; bu yüzden bilgi güvenliği yönetimi olan kuruluşlar için tanıdık bir iskelet sunar.
 Benim durumum: baş denetçi eğitimi, kurum belgelendirmesi değil
@@ -179,7 +179,7 @@ https://sevgane.com/tr/fractional-head-of-ai/
 
 Tam zamanlı yönetici almadan yapay zekâ liderliği: fractional Head of AI / CAIO ne yapar, hangi işaretler gerektirir, CTO farkı ve ilk 90 gün.
 
-Yarı Zamanlı (Fractional) Head of AI ve Chief AI Officer
+Fractional Head of AI · Yarı Zamanlı CAIO
 Fractional Head of AI ne demek?
 Fractional (yarı zamanlı) Head of AI , bir kuruluşun yapay zekâ liderliğini tam zamanlı bir yönetici işe almadan, haftanın belirli günlerinde ya da belirli bir dönem boyunca üstlenen kişidir. Aynı rol bazen fractional Chief AI Officer (CAIO) adıyla geçer. Görev değişmez: hangi yapay zekâ işinin yapılacağına karar verdirmek, ekibi ve tedarikçileri tek bir plana bağlamak, riskleri ve yönetişimi baştan kurmak ve sonucu ölçmek. Fark, kuruluşun ihtiyacı kadar zaman ayrılmasıdır.
 Hangi işaretler bu rolü gerektirir?
@@ -228,7 +228,7 @@ https://sevgane.com/tr/proje-yonetimi/
 
 Yapay zekâ projelerinde proje lideri / ekip kaptanı: keşiften bakıma yöntem, kapsam-bütçe-risk kontrolü, ISO 42001.
 
-Proje Yönetimi
+Proje Yönetimi: AI Projelerinde Proje Lideri
 Yapay zekâ projelerinde proje lideri ve ekip kaptanı
 Ben Yunus Sevğane. Yazılım geliştirici kökenli bir proje yöneticisiyim ve yapay zekâ (AI) projelerinde proje lideri / ekip kaptanı olarak çalışmak istiyorum. 2014'ten beri ekip ve proje yönetimi süreçlerini yürütüyorum; bu süre içinde 200'den fazla kurumsal web sitesi, 10'dan fazla mobil uygulama ve 3'ten fazla pazaryeri entegrasyonu ortaya çıktı. AI agent süreçleri, LLM RAG ve LLM ince ayarı alanlarında çalıştım; ISO/IEC 42001:2023 baş denetçi eğitimimi yapay zekâ yönetişimi için çerçeve olarak kullanıyorum.
 Aradığım pozisyon
@@ -273,7 +273,7 @@ https://sevgane.com/tr/services/
 
 Yapay zekâ projeleri, proje yönetimi, web, mobil, backend, DevOps, ISO uyumu, IT danışmanlık ve pazaryeri entegrasyonu: her alanda yönetim yöntemim.
 
-Hizmetlerim
+Hizmetlerim — AI Projeleri, Proje Yönetimi, Web, Mobil
 Proje lideri olarak hizmetlerim
 Ana işim, yapay zekâ ve dijital projeleri proje lideri olarak baştan sona yürütmektir; aşağıdaki teknik alanlar bu yönetimin altında yer alır. Her hizmet sayfasında ne yaptığımı, adımları, teslimleri, kullandığım araçları ve bu alanı nasıl yönettiğimi bulabilirsiniz.
 Alanlar
@@ -301,7 +301,7 @@ https://sevgane.com/tr/projeler/
 
 200+ kurumsal web sitesi, 10+ mobil uygulama, 3+ pazaryeri entegrasyonu, altyapı ve yapay zekâ projeleri: proje türlerine göre yürüttüğüm işler ve rolüm.
 
-Projeler ve Vaka Çalışmaları
+Projeler ve Vaka Çalışmaları — Yunus Sevğane
 Yürüttüğüm projelerin türleri
 Bu sayfada yalnızca belgelerimle doğrulanan işleri anlatıyorum: 2014'ten beri yürüttüğüm çalışmalar. Müşteri adı, fiyat ya da ölçülmemiş sonuç yazmıyorum; ihtiyaç hâlinde çalıştığım projeler ve hizmet verdiğim müşteriler hakkında ek bilgiyi doğrudan paylaşabilirim.
 Kurumsal web siteleri: 200'den fazla
@@ -314,6 +314,7 @@ Kapsam: ürün, stok, fiyat ve sipariş akışları.
 Yaklaşım: hata ve yeniden deneme mekanizmaları, test ortamında sipariş ve stok senaryolarıyla doğrulama, kademeli canlıya alma.
 Teknoloji: Node.js ve ASP; MongoDB, Redis ve T-SQL.
 Pazaryeri adları ve müşteri bilgisi bu sayfada yer almaz; ihtiyaç hâlinde görüşmede paylaşabilirim.
+Gaziantep'teki işletmelere yönelik web, uygulama ve reklam işlerini Ajans Mobil adıyla yürütüyorum.
 Altyapı ve ekip kurma
 Birçok özel projede altyapı geliştirme ve ekip kurma sorumluluğu aldım. Bu işlerde hedef, tek bir kişiye bağımlı olmayan, devredilebilir bir yapı bırakmaktır. Ayrıntı: DevOps ve Altyapı , Backend ve Sistem Mimarisi .
 Yapay zekâ ve bilgi güvenliği projeleri
@@ -335,7 +336,7 @@ https://sevgane.com/tr/ozgecmis/
 
 Yunus Sevğane özgeçmişi: 2006'dan bugüne çalışma geçmişi, AI ve ISO eğitimleri, yetkinlikler ve uzaktan çalışma deneyimi (Kanada, Dubai, Almanya).
 
-Özgeçmiş
+Özgeçmiş — Yunus Sevğane, AI Projelerinde Proje Lideri
 Özgeçmişim
 Yazılım geliştirici kökenli bir proje yöneticisiyim; yapay zekâ projelerinde proje lideri / ekip kaptanı olarak uzaktan C-level rollere (Head of AI, AI Program Director, CTO düzeyi) açığım. 2014'ten beri Senior Engineering Manager olarak ekip ve proje yönetimi süreçlerini yürütüyorum. Öncesinde Mor Medya'da Senior Developer, Cemre Teknoloji'de Software Developer ve Emre Carpet Design'da grafik tasarımcı olarak çalıştım. Yöntemim için Proje Yönetimi , iş türleri için Projeler , teklif için İletişim sayfalarına bakabilirsiniz.
 Uluslararası uzaktan çalışma deneyimi
@@ -418,7 +419,7 @@ https://sevgane.com/tr/sertifikalar/
 
 Eğitim ve sertifikalar: ISO/IEC 42001 (yapay zekâ yönetişimi), 27001, 9001, 20000-1 baş denetçi eğitimleri; siber güvenlik, etik hacker, adli bilişim.
 
-Sertifikalar
+Sertifikalar — ISO 42001 / 27001 Baş Denetçi, Siber Güvenlik
 Eğitim ve Sertifikalar
 Aşağıdaki liste, katıldığım eğitimleri kurumlarıyla ve tarihleriyle özetler. Belge numaraları ve kişisel bilgiler bu sayfada yayınlanmaz; doğrulama için ilgili kuruma başvurulabilir.
 Yönetim sistemleri baş denetçi eğitimleri (2025)
@@ -453,7 +454,7 @@ https://sevgane.com/tr/blog/
 
 Yapay zekâ projelerinde proje yönetimi, ISO/IEC 42001 yönetişimi ve uzaktan ekip liderliği üzerine yazılar.
 
-Blog
+Blog: Yapay Zekâ Proje Yönetimi Yazıları
 Yapay zekâ projelerinde proje yönetimi, ISO/IEC 42001 bakışıyla yönetişim ve uzaktan ekip liderliği üzerine notlar. Yazılar yalnızca kendi çalışma yöntemimi ve bilgi birikimimi anlatır; belirli bir müşteri ya da ölçülmüş sonuç iddiası içermez.
 Yönetişim · 26 Kasım 2026 · 3 dk okuma
 AB Yapay Zekâ Yasası ve ISO/IEC 42001: proje lideri için eşleme
@@ -488,7 +489,7 @@ https://sevgane.com/tr/iletisim/
 
 AI projeleri için proje lideri Yunus Sevğane'den teklif isteyin: WhatsApp, telefon, e-posta.
 
-İletişim
+İletişim ve Teklif İste — Yunus Sevğane, AI Proje Lideri
 Projenizi ya da rol beklentinizi birkaç cümleyle yazın; genellikle 24 saat içinde dönerim.
 Mesaj gönderin
 Ad Soyad E-posta
@@ -516,7 +517,7 @@ https://sevgane.com/tr/hakkimizda/
 
 Yunus Sevğane kimdir?
 
-Hakkımda
+Hakkımda — Yunus Sevğane, AI Projelerinde Proje Lideri
 Yunus Sevğane
 Yazılım geliştirici kökenli bir proje yöneticisiyim. Yapay zekâ (AI) projelerinde proje lideri / ekip kaptanı olarak çalışmak istiyorum; açık olduğum roller Head of AI, AI Program Director ve CTO düzeyinde uzaktan C-level pozisyonlardır. Web, mobil, yapay zekâ ve bilgi güvenliği/ISO uyum projelerini keşiften bakıma kadar yönettim. Yazılım geliştirici geçmişim sayesinde teknik ekiple aynı dili konuşur, kapsam, bütçe ve riski teknik gerçeklikle birlikte ele alırım. Yaklaşımımın ayrıntısı Proje Yönetimi ve Çalışma Biçimi sayfalarında.
 Frontend, backend, DevOps ve yapay zekâ geliştirme süreçlerinde sağlam yazılım geliştirme ilkelerini uygularım. 2025 itibarıyla siber güvenlik, etik hacker, adli bilişim ve ISO yönetim sistemleri denetçiliği alanlarında aldığım eğitimlerle bu bakışı bilgi güvenliği ve yapay zekâ yönetişimi tarafına da taşıdım.
@@ -554,7 +555,7 @@ https://sevgane.com/tr/calisma-bicimi/
 
 AI ve yazılım projelerinde nasıl çalışırım: ön görüşme, yazılı kapsam, düzenli durum bildirimi, aşamalı teslim, uzaktan ve farklı saat dilimlerinde çalışma.
 
-Çalışma Biçimi
+Nasıl Çalışırım — AI Proje Lideri Çalışma Biçimi
 Birlikte çalışırken ne bekleyebilirsiniz?
 Proje yönetiminde en pahalı şey belirsizliktir. Bu yüzden çalışma biçimim üç ilkeye dayanır: ne yapılacağı yazılı olur, ilerleme görünür olur ve sorunlar büyümeden konuşulur. Aşağıda bir projenin benimle nasıl ilerlediğini sırasıyla bulabilirsiniz.
 1. Ön görüşme
@@ -592,7 +593,7 @@ https://sevgane.com/tr/sss/
 
 Uzaktan ve farklı saat dilimlerinde çalışma, açık olduğum AI rolleri, ISO 42001, çalışma modeli ve teklif süreci hakkında sık sorulan sorular.
 
-Sıkça Sorulan Sorular
+Sıkça Sorulan Sorular — Yunus Sevğane, AI Proje Lideri
 Birlikte çalışmadan önce merak edilenler
 Bir proje lideriyle çalışmadan ya da uzaktan bir AI rolü için görüşmeden önce merak edilenleri aşağıda topladım: uzaktan ve farklı saat dilimlerinde çalışma, açık olduğum roller, yapay zekâ yönetişimi, çalışma modeli, yöntemler ve teklif süreci. Cevabını bulamadığınız soru için iletişim sayfasından yazabilirsiniz.
 Yöntemimin ayrıntısı Proje Yönetimi ve Çalışma Biçimi sayfalarında, yürüttüğüm iş türleri Projeler sayfasındadır. Teknik hizmet alanlarımın tamamı için Hizmetlerim sayfasına bakabilirsiniz.
@@ -626,7 +627,7 @@ https://sevgane.com/tr/gizlilik-politikasi/
 
 sevgane.com gizlilik politikası: Yunus Sevğane tarafından hangi verilerin işlendiği, hangi amaçla kullanıldığı, ne kadar saklandığı ve nasıl korunduğu.
 
-Gizlilik Politikası
+Gizlilik Politikası — Yunus Sevğane (sevgane.com)
 Gizlilik Politikası
 Bu politika, Yunus Sevğane tarafından işletilen https://sevgane.com sitesini ziyaret ettiğinizde hangi verilerin işlendiğini, hangi amaçla kullanıldığını ve nasıl korunduğunu açıklar. Veri sorumlusu Yunus Sevğane'dir.
 Hangi veriler işlenir?
@@ -647,7 +648,7 @@ https://sevgane.com/tr/kisisel-veriler/
 
 6698 sayılı KVKK kapsamında aydınlatma metni: veri sorumlusu Yunus Sevğane, işlenen kişisel veriler, amaçlar, hukuki sebepler ve veri aktarımı.
 
-Kişisel Veriler
+Kişisel Veriler ve KVKK Aydınlatma — Yunus Sevğane
 Kişisel Verilerin Korunması ve Aydınlatma Metni
 Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 10. maddesi kapsamında sevgane.com ziyaretçilerini ve benimle iletişime geçen kişileri bilgilendirmek amacıyla hazırlanmıştır.
 Veri sorumlusu
@@ -669,7 +670,7 @@ https://sevgane.com/tr/kullanici-haklari/
 
 KVKK 11.
 
-Kullanıcı Hakları
+Kullanıcı Hakları (KVKK 11) — Yunus Sevğane
 Kullanıcı Hakları
 6698 sayılı Kanun'un 11. maddesi uyarınca kişisel verisi işlenen herkes, veri sorumlusu olan Yunus Sevğane'ye başvurarak aşağıdaki haklarını kullanabilir.
 Haklarınız
@@ -693,7 +694,7 @@ https://sevgane.com/tr/yasal-uyari/
 
 sevgane.com yasal uyarı: kullanım koşulları, fikri mülkiyet hakları, üçüncü taraf bağlantılar ve sorumluluk sınırları hakkında bilgilendirme.
 
-Yasal Uyarı
+Yasal Uyarı — Yunus Sevğane (sevgane.com)
 Yasal Uyarı
 sevgane.com sitesine erişerek bu koşulları kabul etmiş sayılırsınız. Site, Yunus Sevğane tarafından bilgilendirme amacıyla yayınlanır.
 Fikri mülkiyet
@@ -712,7 +713,7 @@ https://sevgane.com/tr/cerez-politikasi/
 
 Yunus Sevğane tarafından işletilen sevgane.com sitesinde kullanılan çerezler, kullanım amaçları ve çerez tercihlerinizi nasıl yönetebileceğiniz.
 
-Çerez Politikası
+Çerez Politikası — Yunus Sevğane (sevgane.com)
 Çerez Politikası
 Bu politika, Yunus Sevğane tarafından işletilen https://sevgane.com internet sitesinde kullanılan çerezleri, bunların hangi amaçlarla kullanıldığını ve tercihlerinizi nasıl yönetebileceğinizi açıklar. Çerezler aracılığıyla elde edilen kişisel veriler 6698 sayılı Kişisel Verilerin Korunması Kanunu’na uygun olarak işlenir.
 Çerez nedir?
@@ -737,7 +738,7 @@ https://sevgane.com/tr/web-gelistirme/
 
 200'den fazla kurumsal web sitesi: HTML, CSS, JavaScript, Node.js ve ASP ile hızlı, güvenli ve aramaya uygun web çözümleri; adım adım yönetim yöntemim.
 
-Web Geliştirme
+Web Geliştirme ve Kurumsal Web Projeleri — Yunus Sevğane
 Web Geliştirme
 2014'ten beri 200'den fazla kurumsal web sitesi geliştirdim. Tasarımdan yayına kadar süreci tek elden yürütür; siteyi hızlı, erişilebilir ve arama motorlarına uygun kurarım.
 Bu hizmet kimler için?
@@ -796,7 +797,7 @@ https://sevgane.com/tr/mobil-uygulama-gelistirme/
 
 10'dan fazla mobil uygulama: Flutter, React Native, Java ve Swift ile Android ve iOS; sprint, test ve mağaza sürecini nasıl yönettiğim.
 
-Mobil Uygulama Geliştirme
+Mobil Uygulama Geliştirme — Yunus Sevğane
 Mobil Uygulama Geliştirme
 10'dan fazla mobil uygulamayı fikirden yayına taşıdım. Hem tek kod tabanlı hem platforma özel geliştirme yapabiliyor, uygulamayı backend ve veri altyapısıyla birlikte kuruyorum.
 Bu hizmet kimler için?
@@ -854,7 +855,7 @@ https://sevgane.com/tr/yapay-zeka-cozumleri/
 
 AI agent, LLM RAG ve ince ayar projelerinde proje lideri; ISO/IEC 42001 yönetişim bakışı.
 
-Yapay Zekâ Projeleri
+Yapay Zekâ Projeleri ve AI Ekip Liderliği — Yunus Sevğane
 Yapay Zekâ Projeleri ve AI Ekip Liderliği
 Yapay zekâ tabanlı çözümler ve sistem entegrasyonları geliştiriyorum; bugün asıl hedefim bu alanda proje lideri / ekip kaptanı olarak çalışmak. Yapay zekâyı gösteriş için değil, iş süreçlerinde ölçülebilir fayda sağlayan bir araç olarak ele alırım.
 Bu hizmet kimler için?
@@ -915,7 +916,7 @@ https://sevgane.com/tr/backend-sistem-mimarisi/
 
 Node.js, ASP, MongoDB, Redis ve T-SQL ile ölçeklenebilir, güvenli backend ve veritabanı mimarisi; karar kaydından geçiş planına yönetim yöntemim.
 
-Backend ve Sistem Mimarisi
+Backend ve Sistem Mimarisi — Yunus Sevğane
 Backend ve Sistem Mimarisi
 Veritabanı yönetimi, sistem mimarisi ve backend çözümleri geliştiriyorum. Ölçeklenebilir ve güvenli altyapıyı, işin büyümesini kaldıracak şekilde baştan tasarlamaya özen gösteririm.
 Bu hizmet kimler için?
@@ -973,7 +974,7 @@ https://sevgane.com/tr/devops-altyapi/
 
 Full stack DevOps: planlı, tekrarlanabilir ve geri alınabilir yayınlar; altyapı, yedekleme ve izleme düzenini nasıl yönettiğim.
 
-DevOps ve Altyapı
+DevOps ve Altyapı: CI/CD, Yedekleme, İzleme — Yunus Sevğane
 DevOps ve Altyapı
 Full stack DevOps yaklaşımıyla geliştirme ile yayına alma süreçlerini birbirinden ayırmadan yürütürüm. Bu, bir sürümün planlı, tekrarlanabilir ve geri alınabilir biçimde yayına çıkması anlamına gelir.
 Bu hizmet kimler için?
@@ -1031,7 +1032,7 @@ https://sevgane.com/tr/bilgi-guvenligi-iso-27001/
 
 ISO/IEC 27001 ve 42001 baş denetçi eğitimi; siber güvenlik ve adli bilişim.
 
-Bilgi Güvenliği ve ISO Uyumu
+Bilgi Güvenliği ve ISO 42001 / 27001 Uyum — Yunus Sevğane
 Bilgi Güvenliği ve ISO Uyum Projeleri
 Bilgi güvenliğini yazılım geliştirmeden ayrı bir adım olarak değil, sürecin içinde ele alırım. 2025'te bu alanda yoğun eğitim aldım ve ISO yönetim sistemleri ilkelerine uygun projeler yürütüyorum.
 Bu hizmet kimler için?
@@ -1090,7 +1091,7 @@ https://sevgane.com/tr/it-danismanlik/
 
 Teknoloji seçimi, ekip kurma ve tedarikçi koordinasyonu: ihtiyaç görüşmesinden yol haritasına, IT danışmanlık projelerini nasıl yönettiğim.
 
-IT Danışmanlık
+IT Danışmanlık ve Ekip Liderliği — Yunus Sevğane
 IT Danışmanlık ve Ekip Liderliği
 Kurumsal müşterilere yazılım geliştirme ve IT danışmanlık hizmeti veriyorum. Teknoloji seçiminden proje yönetimine kadar karar aşamalarında yanınızda olur, kurulu düzeni sürdürülebilir hâle getirmeye çalışırım.
 Bu hizmet kimler için?
@@ -1148,7 +1149,7 @@ https://sevgane.com/tr/llm-rag-projelerinde-proje-yonetimi/
 
 LLM RAG projesini yönetirken kapsam, kaynak belgeler, yetkilendirme, değerlendirme seti ve izleme nasıl ele alınır?
 
-LLM RAG projelerinde proje yönetimi: kapsam, veri, değerlendirme
+LLM RAG Projelerinde Proje Yönetimi
 Proje Yönetimi · 12 Kasım 2026 · 5 dk okuma · Yunus Sevğane
 RAG (retrieval-augmented generation), bir dil modelinin yanıtını kuruluşun kendi belgelerinden getirilen parçalara dayandırdığı yaklaşımdır. Bu yazı, bir RAG projesini yöneten kişinin hangi kararları erkenden yazıya dökmesi gerektiğini anlatır; ölçülmüş bir sonuç iddiası değil, çalışma yöntemimdir.
 RAG projesi neden yönetim sorunudur?
@@ -1183,7 +1184,7 @@ https://sevgane.com/tr/yapay-zeka-projelerinde-proje-yoneticisinin-rolu/
 
 AI agent, LLM RAG ve ince ayar projelerinde proje yöneticisi ne yapar?
 
-Yapay zekâ projelerinde proje yöneticisinin rolü
+Yapay Zekâ Projelerinde Proje Yöneticisinin Rolü
 Proje Yönetimi · 8 Kasım 2026 · 3 dk okuma · Yunus Sevğane
 Yapay zekâ projelerinde en sık sorulan soru «hangi model?» sorusudur. Oysa bu projelerin çoğu modelin yeteneğinden önce hedefin, verinin ve sorumluluğun belirsizliğinde tıkanır. Proje yöneticisinin işi tam olarak bu boşlukları kapatmaktır. Aşağıda bu rolü nasıl tarif ettiğimi anlatıyorum; bu bir vaka anlatısı ya da ölçülmüş bir sonuç değil, çalışma yöntemimin özeti.
 Proje yöneticisi modeli seçmez, karar çerçevesini kurar
@@ -1219,7 +1220,7 @@ https://sevgane.com/tr/iso-iec-42001-yapay-zeka-yonetisimi-kontrol-listesi/
 
 ISO/IEC 42001 bakışıyla bir yapay zekâ projesinde proje liderinin sorması gereken sorular: amaç, sorumlu, veri, risk, etki, üçüncü taraflar ve izleme.
 
-ISO/IEC 42001 ile yapay zekâ yönetişimi: proje liderinin kontrol listesi
+ISO/IEC 42001 ile Yapay Zekâ Yönetişimi: Kontrol Listesi
 Yönetişim · 8 Kasım 2026 · 3 dk okuma · Yunus Sevğane
 ISO/IEC 42001:2023, yapay zekâ için bir yönetim sistemi standardıdır; yani tek bir modeli ya da ürünü değil, bir kurumun yapay zekâyı nasıl yönettiğini tarif eder. 2025’te bu standart için baş denetçi eğitimi aldım. Bu yazı bir belgelendirme iddiası ya da standardın yerine geçen bir rehber değil; eğitimden ve proje yönetimi deneyimimden süzdüğüm, proje liderinin işini kolaylaştıran bir soru listesidir.
 Önce bir ayrım: kurum belgesi ve çalışma yöntemi
@@ -1268,7 +1269,7 @@ https://sevgane.com/tr/uzaktan-ve-farkli-saat-dilimlerinde-ai-ekibi-yonetmek/
 
 Uzaktan çalışan, farklı saat dilimlerine yayılmış bir yapay zekâ ekibini yönetmek: yazılı iletişim, karar kayıtları, iletişim ritmi, gösterim ve devir.
 
-Uzaktan ve farklı saat dilimlerinde yapay zekâ ekibi yönetmek
+Uzaktan ve Farklı Saat Dilimlerinde AI Ekibi Yönetmek
 Ekip Liderliği · 8 Kasım 2026 · 3 dk okuma · Yunus Sevğane
 Uzaktan çalışan bir ekibi yönetmenin zor tarafı ekibin uzakta olması değil, bilginin kişilerin kafasında kalmasıdır. Farklı saat dilimlerinde bu daha da görünür olur: bir kişi uyurken öbürü karar bekler. Aşağıda uzaktan ve farklı saat dilimlerinde ekiplerle çalışırken kullandığım alışkanlıkları sıralıyorum. Bunlar benim çalışma düzenimin özeti; belirli bir müşteri ya da ölçülmüş bir sonuç iddiası değil.
 1. Yazılı olmayan karar, verilmemiş karardır
@@ -1298,7 +1299,7 @@ https://sevgane.com/tr/ab-yapay-zeka-yasasi-ve-iso-42001/
 
 AB Yapay Zekâ Yasası yükümlülükleri ISO/IEC 42001 maddelerine nasıl eşlenir?
 
-AB Yapay Zekâ Yasası ve ISO/IEC 42001: proje lideri için eşleme
+AB Yapay Zekâ Yasası ve ISO/IEC 42001 Eşlemesi
 Yönetişim · 26 Kasım 2026 · 3 dk okuma · Yunus Sevğane
 AB Yapay Zekâ Yasası — resmî adıyla Tüzük (AB) 2024/1689 — bağlayıcı bir hukuk kuralıdır; ISO/IEC 42001:2023 ise gönüllü bir yapay zekâ yönetim sistemi standardıdır. İkisi aynı şey değildir ama çoğu zaman aynı soruları sorar: amaç ne, sorumlu kim, veri nereden geliyor, risk nasıl ölçülüyor, insan nerede devreye giriyor, sistem nasıl izleniyor? Bu yazı ikisini bir yapay zekâ projesini yöneten proje liderinin gözünden eşler. Hukuki görüş değildir; bağlayıcı yorum için hukuk danışmanına başvurun.
 Yasa kimi kapsar?
